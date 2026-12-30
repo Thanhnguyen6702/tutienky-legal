@@ -13,7 +13,7 @@ pre{white-space:pre-wrap;word-wrap:break-word;font:15px/1.6 -apple-system,"Segoe
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
 </style></head><body><main>
 <header><a class="brand" href="../index.html">Tu Tiên Ký</a><nav><a href="../index.html">Support</a><a href="../delete-account.html">Delete account</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../vi/index.html">Tiếng Việt</a></nav></header>
-<h1>Chính sách quyền riêng tư</h1><p class="muted">Hiệu lực / Effective: 2026-10-06   ·   Nhà phát triển / Developer: Thanh Nguyen   ·   Liên hệ / Contact: support.feedback.vn@gmail.com</p><div class="card"><pre>1. Chúng tôi thu thập gì
+<h1>Chính sách quyền riêng tư</h1><p class="muted">Hiệu lực / Effective: 2026-12-30   ·   Nhà phát triển / Developer: Thanh Nguyen   ·   Liên hệ / Contact: support.feedback.vn@gmail.com</p><div class="card"><pre>1. Chúng tôi thu thập gì
  a) Mã cài đặt: một chuỗi ngẫu nhiên app tự tạo lần đầu mở game, dùng để đăng nhập ẩn danh (tài khoản khách gắn với máy
     này). KHÔNG phải mã phần cứng, không phải IDFA / Advertising ID. Máy chủ gán cho bạn một mã người chơi (User ID).
  b) Nếu bạn CHỌN đăng ký tài khoản (từ Luyện Khí tầng 5): bằng tên đăng nhập + mật khẩu của game -&gt; chúng tôi lưu tên đăng
@@ -25,22 +25,30 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
     quanh làm bằng chứng), danh sách người bạn đã chặn, thời điểm bạn đồng ý Quy tắc trò chuyện, nhật ký thao tác trên máy chủ
     (audit). Địa chỉ IP chỉ được lưu khi đăng nhập sai (để chặn dò mật khẩu), kèm thời điểm, tối đa 1 ngày.
  f) Trên máy của bạn: bản lưu game, cài đặt, phiên đăng nhập (được mã hóa).
- KHÔNG thu thập: vị trí, danh bạ, ảnh, camera, micro, dữ liệu sức khỏe, thông tin thanh toán. KHÔNG có quảng cáo,
- KHÔNG SDK analytics / theo dõi của bên thứ ba, KHÔNG theo dõi bạn qua app / web khác.
+ g) Mua hàng: Google Play hoặc App Store thu tiền; chúng tôi không thấy thông tin thẻ hay ngân hàng của bạn. Chúng tôi lưu gói đã mua, mã
+    đơn hàng và thời điểm, để giao gói và xử lý hoàn tiền.
+ h) Quảng cáo: chỉ hiện khi bạn tự chọn xem để nhận thưởng. Google AdMob nhận mã quảng cáo (nếu máy bạn cho phép), địa chỉ IP (cho biết
+    vị trí gần đúng), thông tin thiết bị và việc xem quảng cáo. Nơi luật yêu cầu (châu Âu, Anh) bạn được hỏi đồng ý trước và đổi lại được trong
+    phần cài đặt của game.
+ i) Chẩn đoán lỗi: Google Firebase (Crashlytics, Analytics) nhận báo cáo lỗi, sự kiện sử dụng cơ bản, thông tin thiết bị và mã người chơi,
+    để chúng tôi tìm và sửa lỗi.
+ KHÔNG thu thập: vị trí chính xác, danh bạ, ảnh, camera, micro, dữ liệu sức khỏe. Trên iOS chúng tôi không xin mã IDFA.
 
 2. Dùng để làm gì
- Chỉ để vận hành trò chơi: lưu tiến trình, chơi cùng người khác, chat, đăng nhập tài khoản đã đăng ký trên máy mới, giữ an toàn cộng đồng
- (lọc từ ngữ, xử lý báo cáo, chặn spam / gian lận). Không bán, không cho thuê, không chia sẻ dữ liệu với bên thứ ba để quảng cáo.
+ Để vận hành trò chơi: lưu tiến trình, chơi cùng người khác, chat, đăng nhập tài khoản đã đăng ký trên máy mới, giữ an toàn cộng đồng
+ (lọc từ ngữ, xử lý báo cáo, chặn spam / gian lận). Không bán, không cho thuê dữ liệu. Dữ liệu quảng cáo ở mục 1h gửi cho Google AdMob để hiện và đo quảng cáo bạn chọn xem.
 
 3. Chia sẻ
  - Người chơi khác thấy: tên nhân vật, cảnh giới, ngoại hình, tông môn, tin chat bạn gửi vào kênh họ ở trong.
  - Nhà cung cấp hạ tầng: máy chủ thuê (VPS) chạy Nakama + PostgreSQL lưu dữ liệu thay chúng tôi.
- - Google / Apple: chỉ khi bạn bấm đăng ký / đăng nhập bằng Google / Apple, để xác minh tài khoản.
+ - Google / Apple: để xác minh tài khoản khi bạn bấm đăng ký / đăng nhập, và để kiểm tra đơn mua.
+ - Google AdMob và Firebase: dữ liệu ở mục 1h và 1i, theo chính sách của Google (https://policies.google.com/privacy).
  - Cơ quan nhà nước: khi pháp luật bắt buộc, hoặc khi có nội dung gây hại cho trẻ em (báo cáo cho cơ quan có thẩm quyền).
 
 4. Lưu giữ bao lâu
  - Tin nhắn chat: nhắn riêng 30 ngày; kênh tông môn 7 ngày; kênh khu vực / nhóm 24 giờ; kênh thế giới chỉ giữ 200 tin gần nhất.
  - Báo cáo vi phạm: tới khi xử lý xong + 180 ngày. Nhật ký thao tác (audit): 90 ngày.
+ - Hồ sơ mua hàng: giữ để xử lý hoàn tiền và kế toán; sau khi xóa tài khoản thì không còn gắn với tài khoản đó.
  - Dữ liệu tài khoản: tới khi bạn xóa tài khoản. Tài khoản khách (chưa đăng ký) chỉ vào được từ máy đã tạo nó: gỡ game hay
    đổi máy là không vào lại được; dữ liệu của nó vẫn được xóa khi bạn yêu cầu (mục 5).
 
@@ -49,8 +57,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
  (cần mã người chơi hiển thị trong trang Tài khoản; để chứng minh là chủ tài khoản, gửi từ email Google / Apple đã đăng ký,
  hoặc xóa ngay trong game trên máy đang chơi / sau khi đăng nhập bằng tên đăng nhập). Tài khoản được giữ 7 ngày để bạn đổi ý, sau đó máy chủ xóa vĩnh viễn:
  tài khoản, thiết bị đăng nhập, tên đăng nhập + mật khẩu băm, liên kết Google / Apple, tiến trình, vật phẩm, bạn bè, tư cách tông môn, TẤT CẢ tin chat bạn
- đã gửi, và kết thúc các phiên đấu giá đang mở (xóa tên người bán). Chỉ giữ lại, theo mục 4: báo cáo vi phạm liên quan đến bạn
- và nhật ký audit (không gắn với tài khoản nào còn tồn tại), rồi tự xóa khi hết hạn. Bản lưu trên máy bị xóa khi gỡ app.
+ đã gửi, và kết thúc các phiên đấu giá đang mở (xóa tên người bán). Chỉ giữ lại, theo mục 4: hồ sơ mua hàng, báo cáo vi phạm liên quan đến bạn và nhật ký audit (không gắn với tài khoản nào còn tồn tại); báo cáo và nhật ký tự xóa khi hết hạn. Bản lưu trên máy bị xóa khi gỡ app.
 
 6. Trẻ em
  Game dành cho người từ 13 tuổi trở lên và không nhắm tới trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập dữ liệu của trẻ

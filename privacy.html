@@ -13,7 +13,7 @@ pre{white-space:pre-wrap;word-wrap:break-word;font:15px/1.6 -apple-system,"Segoe
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
 </style></head><body><main>
 <header><a class="brand" href="index.html">Immortal Chronicles</a><nav><a href="index.html">Support</a><a href="delete-account.html">Delete account</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="vi/index.html">Tiếng Việt</a></nav></header>
-<h1>Privacy policy</h1><p class="muted">Hiệu lực / Effective: 2026-10-06   ·   Nhà phát triển / Developer: Thanh Nguyen   ·   Liên hệ / Contact: support.feedback.vn@gmail.com</p><div class="card"><pre>1. What we collect
+<h1>Privacy policy</h1><p class="muted">Hiệu lực / Effective: 2026-12-30   ·   Nhà phát triển / Developer: Thanh Nguyen   ·   Liên hệ / Contact: support.feedback.vn@gmail.com</p><div class="card"><pre>1. What we collect
  a) Install ID: a random string the app creates on first launch for anonymous sign-in (a guest account tied to this
     device). It is NOT a hardware identifier and NOT the IDFA / Advertising ID. The server assigns you a player ID (User ID).
  b) If you CHOOSE to register your account (from Qi Refining stage 5): with a game username + password -&gt; we store the username
@@ -25,22 +25,30 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
     messages as evidence), the players you blocked, when you accepted the Chat Rules, a server-side action log (audit).
     IP addresses are stored only after a failed sign-in (to stop password guessing), with the time, for at most 1 day.
  f) On your device: save files, settings, an encrypted login session.
- We do NOT collect location, contacts, photos, camera, microphone, health or payment data. NO ads, NO third-party analytics or
- tracking SDKs, NO tracking across other companies&#x27; apps or websites.
+ g) Purchases: Google Play or the App Store takes the payment; we never see your card or bank details. We keep the pack, the order
+    number and the time, to deliver it and to handle refunds.
+ h) Ads: shown only when you choose to watch one for a reward. Google AdMob receives the advertising ID (if your device allows it),
+    the IP address (which gives an approximate location), device information and how the ad was viewed. Where the law requires it
+    (Europe, UK) you are asked for consent first and can change your choice in the game's settings.
+ i) Diagnostics: Google Firebase (Crashlytics, Analytics) receives crash reports, basic usage events, device information and your
+    player ID, so we can find and fix errors.
+ We do NOT collect precise location, contacts, photos, camera, microphone or health data. On iOS we do not ask for the IDFA.
 
 2. How we use it
- Only to run the game: save progress, play with others, chat, sign in to a registered account on a new device, keep the community safe
- (word filter, handling reports, stopping spam / cheating). We do not sell, rent or share data with third parties for advertising.
+ To run the game: save progress, play with others, chat, sign in to a registered account on a new device, keep the community safe
+ (word filter, handling reports, stopping spam / cheating). We do not sell or rent your data. The ad data in 1h goes to Google AdMob to show and measure the ads you choose to watch.
 
 3. Sharing
  - Other players see: your character name, realm, appearance, sect, and chat messages you send in channels they are in.
  - Infrastructure provider: a rented server (VPS) running Nakama + PostgreSQL stores the data on our behalf.
- - Google / Apple: only when you tap link / sign in, to verify the account.
+ - Google / Apple: to verify the account when you tap link / sign in, and to check a purchase.
+ - Google AdMob and Firebase: the data in 1h and 1i, under Google's own policy (https://policies.google.com/privacy).
  - Authorities: when required by law, or when content harms children (reported to the competent authorities).
 
 4. Retention
  - Chat: direct messages 30 days; sect channels 7 days; area / party channels 24 hours; world channel keeps the latest 200 messages.
  - Abuse reports: until resolved + 180 days. Server action log (audit): 90 days.
+ - Purchase records: kept for refunds and accounting; after the account is deleted they are no longer linked to it.
  - Account data: until you delete your account. A guest (unregistered) account can only be reached from the device that
    created it: uninstalling or changing phones makes it unreachable; its data is still deleted on request (section 5).
 
@@ -49,8 +57,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
  (you need the player ID shown on the Account page; to prove ownership, send the request from the email of the registered
  Google / Apple account, or delete in the game on the device you play on / after signing in with your username). The account is kept 7 days so you can change your mind, then the server
  permanently deletes: the account, sign-in devices, username + password hash, Google / Apple links, progress, items, friends, sect membership, ALL chat
- messages you sent, and ends your open auction listings (seller name removed). Kept only as stated in section 4: abuse reports
- involving you and the audit log (no longer linked to any existing account), deleted when they expire. Local saves are removed
+ messages you sent, and ends your open auction listings (seller name removed). Kept only as stated in section 4: purchase records, abuse reports involving you and the audit log (no longer linked to any existing account); reports and the log are deleted when they expire. Local saves are removed
  when you uninstall the app.
 
 6. Children
